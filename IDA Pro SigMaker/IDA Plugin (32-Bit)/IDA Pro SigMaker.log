@@ -1,0 +1,45 @@
+﻿  Main.cpp
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\include\expected(11): warning STL4038: The contents of <expected> are available only with C++23 or later.
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\include\format(42): warning STL4038: The contents of <format> are available only with C++20 or later.
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Plugin.h(2,10): error C1083: Cannot open include file: 'ida.hpp': No such file or directory
+  (compiling source file 'Main.cpp')
+  
+  Plugin.cpp
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Plugin.h(2,10): error C1083: Cannot open include file: 'ida.hpp': No such file or directory
+  (compiling source file 'Plugin.cpp')
+  
+  SignatureUtils.cpp
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\include\expected(11): warning STL4038: The contents of <expected> are available only with C++23 or later.
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\include\format(42): warning STL4038: The contents of <format> are available only with C++20 or later.
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Plugin.h(2,10): error C1083: Cannot open include file: 'ida.hpp': No such file or directory
+  (compiling source file 'SignatureUtils.cpp')
+  
+  Utils.cpp
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\include\string_view(12): warning STL4038: The contents of <string_view> are available only with C++17 or later.
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.h(13,29): error C2039: 'string_view': is not a member of 'std'
+  (compiling source file 'Utils.cpp')
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\include\regex(77,1):
+      see declaration of 'std'
+  
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.h(13,29): error C2065: 'string_view': undeclared identifier
+  (compiling source file 'Utils.cpp')
+  
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.h(13,41): error C2146: syntax error: missing ')' before identifier 'text'
+  (compiling source file 'Utils.cpp')
+  
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.cpp(3,29): error C2039: 'string_view': is not a member of 'std'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\include\regex(77,1):
+      see declaration of 'std'
+  
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.cpp(3,6): error C2374: 'SetClipboardText': redefinition; multiple initialization
+      E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.h(13,6):
+      see declaration of 'SetClipboardText'
+  
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.cpp(3,6): error C2086: 'bool SetClipboardText': redefinition
+      E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.h(13,6):
+      see declaration of 'SetClipboardText'
+  
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.cpp(3,29): error C2065: 'string_view': undeclared identifier
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.cpp(3,41): error C2146: syntax error: missing ')' before identifier 'text'
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.cpp(3,48): error C2143: syntax error: missing ';' before '{'
+E:\desktop\sigmaker-main\sigmaker-main\IDA Pro SigMaker\Utils.cpp(3,48): error C2447: '{': missing function header (old-style formal list?)

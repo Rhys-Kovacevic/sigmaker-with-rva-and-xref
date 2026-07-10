@@ -1,0 +1,62 @@
+﻿  Main.cpp
+E:\github\sigmaker with rva and xref\SDK\include\pro.h(3847,13): warning C4267: 'argument': conversion from 'size_t' to 'uint32', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\SDK\include\pro.h(3873,13): warning C4267: 'argument': conversion from 'size_t' to 'uint32', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\SDK\include\pro.h(3894,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\SDK\include\pro.h(4709,109): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\SDK\include\nalt.hpp(1450,63): warning C4267: 'return': conversion from 'size_t' to 'ushort', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\SDK\include\ua.hpp(922,30): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\SDK\include\idp.hpp(1910,17): warning C4244: 'initializing': conversion from 'ssize_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\SDK\include\idp.hpp(2333,12): warning C4244: 'initializing': conversion from 'ssize_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\SDK\include\idp.hpp(2498,12): warning C4244: 'initializing': conversion from 'ssize_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\SDK\include\idp.hpp(2689,12): warning C4244: 'initializing': conversion from 'ssize_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\SDK\include\idp.hpp(3301,14): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+E:\github\sigmaker with rva and xref\IDA Pro SigMaker\Main.cpp(471,31): warning C4838: conversion from 'int' to 'uint8_t' requires a narrowing conversion
+E:\github\sigmaker with rva and xref\IDA Pro SigMaker\Main.cpp(480,31): warning C4838: conversion from 'int' to 'uint8_t' requires a narrowing conversion
+E:\github\sigmaker with rva and xref\IDA Pro SigMaker\Main.cpp(517,32): warning C4838: conversion from 'int' to 'uint8_t' requires a narrowing conversion
+E:\github\sigmaker with rva and xref\IDA Pro SigMaker\Main.cpp(526,32): warning C4838: conversion from 'int' to 'uint8_t' requires a narrowing conversion
+E:\github\sigmaker with rva and xref\IDA Pro SigMaker\Main.cpp(554,48): warning C4244: 'initializing': conversion from 'unsigned __int64' to 'uint32_t', possible loss of data
+E:\github\sigmaker with rva and xref\SDK\include\pro.h(3274,12): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Main.cpp')
+      E:\github\sigmaker with rva and xref\SDK\include\pro.h(3274,12):
+      the template instantiation context (the oldest one first) is
+          E:\github\sigmaker with rva and xref\SDK\include\pro.h(3731,15):
+          see reference to class template instantiation '_qstring<char>' being compiled
+          E:\github\sigmaker with rva and xref\SDK\include\pro.h(3265,8):
+          while compiling class template member function 'bool _qstring<char>::ends_with(const qchar *,ssize_t) const'
+          with
+          [
+              qchar=char
+          ]
+              E:\github\sigmaker with rva and xref\SDK\include\pro.h(3745,3):
+              see the first reference to '_qstring<char>::ends_with' in '_qstring<char>::split'
+  
+Plugin.obj : warning LNK4197: export 'PLUGIN' specified multiple times; using first specification
+     Creating library E:\github\sigmaker with rva and xref\x64\SigMaker64.lib and object E:\github\sigmaker with rva and xref\x64\SigMaker64.exp
+  Generating code
+  157 of 2585 functions ( 6.1%) were compiled, the rest were copied from previous compilation.
+    136 functions were new in current compilation
+    154 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  IDA Pro SigMaker.vcxproj -> E:\github\sigmaker with rva and xref\x64\SigMaker64.dll
